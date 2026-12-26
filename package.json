@@ -1,6 +1,6 @@
 {
   "name": "@acuminous/ajv-formats-human-duration",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Ajv formats for durations written as 10s, 5m or 1h 30m",
   "type": "module",
   "main": "index.js",
