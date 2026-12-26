@@ -1,4 +1,4 @@
-# @acuminous/ajv-formats-human-duration
+# ajv-formats-human-duration
 
 Formats for [Ajv](https://ajv.js.org) that check a duration written the way people write them in configuration, such as `10s`, `5m` or `1h 30m`.
 
