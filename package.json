@@ -1,0 +1,39 @@
+{
+  "name": "@acuminous/ajv-formats-human-duration",
+  "version": "0.1.0",
+  "description": "Ajv formats for durations written as 10s, 5m or 1h 30m",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": ["index.js", "index.d.ts", "CHANGELOG.md"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["ajv", "ajv-formats", "json-schema", "format", "duration", "parse-duration"],
+  "author": "Stephen Cresswell",
+  "license": "ISC",
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "ajv": "^8.0.0",
+    "parse-duration": "^2.0.0"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "parse-duration": "^2.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/acuminous/ajv-formats-human-duration.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
